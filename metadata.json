@@ -1,0 +1,7 @@
+{
+  "name": "Khon Phinil Blog",
+  "description": "A personal technology blog by Khon Phinil, second-year Digital Economy student at National University of Management, featuring articles, CV, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

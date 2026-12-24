@@ -1,0 +1,17 @@
+name = "khon-phinil-blog"
+main = "worker/index.js"
+compatibility_date = "2024-04-01"
+
+# Serve static React Vite build
+[site]
+bucket = "./dist"
+
+# Cloudflare R2 bucket binding
+[[r2_buckets]]
+binding = "R2_BUCKET"
+bucket_name = "khon-phinil-media"
+preview_bucket_name = "khon-phinil-media-dev"
+
+# Environment variables
+[vars]
+CDN_DOMAIN = "cdn.khonphinil.com"
